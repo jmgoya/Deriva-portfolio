@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-22T12:00:00.000Z",
+  "theme": "dark",
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "scale": 1
+  },
+  "shapes": [
+    {
+      "id": "e88e5f4c-9ba6-4a1f-8297-8444f321b2fe",
+      "type": "table",
+      "x": 300,
+      "y": 0,
+      "width": 270,
+      "height": 68,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(167,139,250,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Exportable",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "uml-interface",
+        "showTypes": false,
+        "showKeys": false,
+        "stereotype": "«interface»",
+        "sections": [
+          {
+            "id": "33156a1f-34dd-49ba-92a7-aa3ea5f8fc95",
+            "rows": [
+              {
+                "id": "8812b54e-1334-4487-a380-f22f09aa7cae",
+                "name": "+ exportar(): Blob",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "f775dc6c-3d8f-4f21-8cd1-d2e534e45e52",
+      "type": "table",
+      "x": 0,
+      "y": 190,
+      "width": 270,
+      "height": 119,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(129,140,248,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Lienzo",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "uml-class",
+        "showTypes": false,
+        "showKeys": false,
+        "sections": [
+          {
+            "id": "53b9a3c3-6547-4303-8e61-2310f7dfe770",
+            "rows": [
+              {
+                "id": "16950b3a-9cb1-43d0-b185-14aeff951f10",
+                "name": "- id: uuid",
+                "key": "none"
+              },
+              {
+                "id": "cdd271c3-f554-44d1-8c8d-81992db05690",
+                "name": "- nombre: string",
+                "key": "none"
+              }
+            ]
+          },
+          {
+            "id": "b819b412-24f7-42ac-b28c-ebf6998498da",
+            "rows": [
+              {
+                "id": "fc19ce06-2fc7-461e-a018-6006e2aa17a5",
+                "name": "+ agregar(f: Figura): void",
+                "key": "none"
+              },
+              {
+                "id": "0f73d387-f2e1-41fc-a3c0-aca2440ccac6",
+                "name": "+ exportar(): Blob",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "f3d0553b-eb14-40b0-b93a-9572926fa839",
+      "type": "table",
+      "x": 600,
+      "y": 190,
+      "width": 270,
+      "height": 119,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(52,211,153,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Figura",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "uml-class",
+        "showTypes": false,
+        "showKeys": false,
+        "sections": [
+          {
+            "id": "96e7952e-bf9b-4226-8869-5697c57f2110",
+            "rows": [
+              {
+                "id": "4aa047db-4840-4f64-a5b1-c1c539ed27a8",
+                "name": "- x: number",
+                "key": "none"
+              },
+              {
+                "id": "22bdca29-525a-4a14-9170-c7d75e6cbfa2",
+                "name": "- y: number",
+                "key": "none"
+              },
+              {
+                "id": "22391dfc-33f5-4ff0-af6e-dba32b15ffe5",
+                "name": "- rotacion: number",
+                "key": "none"
+              }
+            ]
+          },
+          {
+            "id": "41710294-7592-4dd7-818b-e85194515f2e",
+            "rows": [
+              {
+                "id": "91ed5294-0210-4460-9c09-846d8c24add8",
+                "name": "+ mover(dx, dy): void",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a15986e-8c1e-4b2a-aecd-16d9a16f629d",
+      "type": "uml-note",
+      "x": 300,
+      "y": 350,
+      "width": 270,
+      "height": 80,
+      "rotation": 0,
+      "fill": "rgba(253,230,138,1)",
+      "stroke": {
+        "color": "rgba(251,191,36,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Un lienzo contiene\nmuchas figuras",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(69,26,3,1)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "abe89204-350f-4816-9ff7-206e47766347",
+      "fromShapeId": "f775dc6c-3d8f-4f21-8cd1-d2e534e45e52",
+      "toShapeId": "e88e5f4c-9ba6-4a1f-8297-8444f321b2fe",
+      "fromAnchor": {
+        "px": 0,
+        "py": -1
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(167,139,250,1)",
+        "width": 1.8,
+        "style": "dashed"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow",
+      "label": {
+        "content": "implementa",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "bgFill": "rgba(30,32,58,1)",
+        "position": 0.5
+      }
+    },
+    {
+      "id": "d4b6c51f-dbcd-4c2a-a685-52d78cf7cedd",
+      "fromShapeId": "f775dc6c-3d8f-4f21-8cd1-d2e534e45e52",
+      "toShapeId": "f3d0553b-eb14-40b0-b93a-9572926fa839",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": false,
+      "endMarker": "crow",
+      "label": {
+        "content": "contiene",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "bgFill": "rgba(30,32,58,1)",
+        "position": 0.5
+      }
+    }
+  ]
+}

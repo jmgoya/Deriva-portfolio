@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-22T12:00:00.000Z",
+  "theme": "dark",
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "scale": 1
+  },
+  "shapes": [
+    {
+      "id": "b0f6f293-3e80-4a20-abc1-c8cfcc27a0fd",
+      "type": "table",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 96,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(129,140,248,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "clientes",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "mr-table",
+        "showTypes": true,
+        "showKeys": true,
+        "sections": [
+          {
+            "id": "ba5a90dd-c495-4b86-883c-b5e2531b373b",
+            "rows": [
+              {
+                "id": "ce458059-09f7-4843-835f-f2adfacbb8c3",
+                "name": "id",
+                "dataType": "int",
+                "key": "PK"
+              },
+              {
+                "id": "8d400e92-ee2b-4cb7-88af-7b7eb698f479",
+                "name": "nombre",
+                "dataType": "varchar(80)",
+                "key": "none"
+              },
+              {
+                "id": "aff2c295-ff8c-4f33-94c9-84599c22731c",
+                "name": "email",
+                "dataType": "varchar(120)",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "0a23d576-a1d3-40c9-ba31-de5ce5d8690f",
+      "type": "table",
+      "x": 430,
+      "y": 0,
+      "width": 280,
+      "height": 119,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(129,140,248,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "pedidos",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "mr-table",
+        "showTypes": true,
+        "showKeys": true,
+        "sections": [
+          {
+            "id": "1337cce4-76fb-45c0-9bb8-50f77e2d7ecd",
+            "rows": [
+              {
+                "id": "6b4d7716-e8e1-43db-8eb9-e248ca18044a",
+                "name": "id",
+                "dataType": "int",
+                "key": "PK"
+              },
+              {
+                "id": "342950fa-853c-437d-832f-8672c7f9503b",
+                "name": "cliente_id",
+                "dataType": "int",
+                "key": "FK"
+              },
+              {
+                "id": "00a93cf0-da9b-4886-8f84-7a8efd4017bd",
+                "name": "fecha",
+                "dataType": "timestamptz",
+                "key": "none"
+              },
+              {
+                "id": "270f6b5a-0969-4a5c-a45c-72e9ccf6c8a4",
+                "name": "total",
+                "dataType": "numeric(10,2)",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "013b2abe-8ec2-4d8c-b6a7-ed241453cbaf",
+      "type": "table",
+      "x": 430,
+      "y": 240,
+      "width": 280,
+      "height": 96,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(251,191,36,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "pedido_items",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "mr-table",
+        "showTypes": true,
+        "showKeys": true,
+        "sections": [
+          {
+            "id": "76dbf3a2-0fa9-49e4-838b-c6c50196aecd",
+            "rows": [
+              {
+                "id": "42836c25-86c5-4964-9d18-e8ba4c4077a2",
+                "name": "pedido_id",
+                "dataType": "int",
+                "key": "PK,FK"
+              },
+              {
+                "id": "993f1da9-1f10-465f-aa1f-060d00e55124",
+                "name": "producto_id",
+                "dataType": "int",
+                "key": "PK,FK"
+              },
+              {
+                "id": "b2f44ce7-7853-4bf4-9294-6b10f18ec567",
+                "name": "cantidad",
+                "dataType": "int",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "1fd35a82-b4ae-41c2-837f-de46ef3e1204",
+      "type": "table",
+      "x": 0,
+      "y": 240,
+      "width": 280,
+      "height": 96,
+      "rotation": 0,
+      "fill": "rgba(30,32,58,0.92)",
+      "stroke": {
+        "color": "rgba(52,211,153,1)",
+        "width": 1.5,
+        "style": "solid"
+      },
+      "text": {
+        "content": "productos",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": true,
+        "italic": false
+      },
+      "table": {
+        "variant": "mr-table",
+        "showTypes": true,
+        "showKeys": true,
+        "sections": [
+          {
+            "id": "60d7edca-64e2-4d03-92a4-a3674c83fc28",
+            "rows": [
+              {
+                "id": "c6d9b6db-d5b6-4823-b3c2-d2aea6c09956",
+                "name": "id",
+                "dataType": "int",
+                "key": "PK"
+              },
+              {
+                "id": "c7225c08-ca72-472b-b79e-88a4619ccb88",
+                "name": "nombre",
+                "dataType": "varchar(80)",
+                "key": "none"
+              },
+              {
+                "id": "8f870a7d-7556-4632-bbb6-d0100853624a",
+                "name": "precio",
+                "dataType": "numeric(10,2)",
+                "key": "none"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "55d31780-2e65-47cf-80e7-3fb46fcffb4b",
+      "fromShapeId": "b0f6f293-3e80-4a20-abc1-c8cfcc27a0fd",
+      "toShapeId": "0a23d576-a1d3-40c9-ba31-de5ce5d8690f",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": false,
+      "endMarker": "crow"
+    },
+    {
+      "id": "cce14f12-fe18-4c36-9426-59679af39ae5",
+      "fromShapeId": "0a23d576-a1d3-40c9-ba31-de5ce5d8690f",
+      "toShapeId": "013b2abe-8ec2-4d8c-b6a7-ed241453cbaf",
+      "fromAnchor": {
+        "px": 0,
+        "py": 1
+      },
+      "toAnchor": {
+        "px": 0,
+        "py": -1
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": false,
+      "endMarker": "crow"
+    },
+    {
+      "id": "a1e5c97d-5a6e-4c40-905f-905bcb2d25e2",
+      "fromShapeId": "1fd35a82-b4ae-41c2-837f-de46ef3e1204",
+      "toShapeId": "013b2abe-8ec2-4d8c-b6a7-ed241453cbaf",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": false,
+      "endMarker": "crow"
+    }
+  ]
+}

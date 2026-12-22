@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-22T12:00:00.000Z",
+  "theme": "dark",
+  "viewport": {
+    "x": 0,
+    "y": 0,
+    "scale": 1
+  },
+  "shapes": [
+    {
+      "id": "f59cff0d-1801-4a99-99f5-6f77142d12c1",
+      "type": "container",
+      "x": 0,
+      "y": 0,
+      "width": 1010,
+      "height": 440,
+      "rotation": 0,
+      "fill": "rgba(100,116,139,0.10)",
+      "stroke": {
+        "color": "rgba(148,163,184,0.7)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Pago",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      }
+    },
+    {
+      "id": "4e0f89d2-ef9c-44af-80d8-293aa9d9658e",
+      "type": "rounded-rect",
+      "x": -260,
+      "y": 90,
+      "width": 170,
+      "height": 70,
+      "rotation": 0,
+      "fill": "rgba(139,92,246,0.22)",
+      "stroke": {
+        "color": "rgba(167,139,250,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Carrito confirmado",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      }
+    },
+    {
+      "id": "15a07865-309d-4a1d-83fe-7636473cf3fb",
+      "type": "parallelogram",
+      "x": 50,
+      "y": 90,
+      "width": 180,
+      "height": 70,
+      "rotation": 0,
+      "fill": "rgba(99,102,241,0.22)",
+      "stroke": {
+        "color": "rgba(129,140,248,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Datos de pago",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      },
+      "containerId": "f59cff0d-1801-4a99-99f5-6f77142d12c1"
+    },
+    {
+      "id": "b28061e8-82a1-404b-b3a5-8ababf120fc4",
+      "type": "diamond",
+      "x": 320,
+      "y": 60,
+      "width": 190,
+      "height": 130,
+      "rotation": 0,
+      "fill": "rgba(245,158,11,0.22)",
+      "stroke": {
+        "color": "rgba(251,191,36,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "¿Pago aprobado?",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      },
+      "containerId": "f59cff0d-1801-4a99-99f5-6f77142d12c1"
+    },
+    {
+      "id": "c13cb15c-91ee-4915-9ff3-7dbf9f7c77dd",
+      "type": "rounded-rect",
+      "x": 640,
+      "y": 90,
+      "width": 180,
+      "height": 70,
+      "rotation": 0,
+      "fill": "rgba(99,102,241,0.22)",
+      "stroke": {
+        "color": "rgba(129,140,248,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Reservar stock",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      },
+      "containerId": "f59cff0d-1801-4a99-99f5-6f77142d12c1"
+    },
+    {
+      "id": "f021dc9f-af66-4af7-b1b2-de559406c031",
+      "type": "rounded-rect",
+      "x": 325,
+      "y": 310,
+      "width": 180,
+      "height": 70,
+      "rotation": 0,
+      "fill": "rgba(239,68,68,0.22)",
+      "stroke": {
+        "color": "rgba(248,113,113,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Avisar rechazo",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      },
+      "containerId": "f59cff0d-1801-4a99-99f5-6f77142d12c1"
+    },
+    {
+      "id": "9e80e5b8-a1f1-4610-af63-ae1d47d4dbad",
+      "type": "note",
+      "x": 50,
+      "y": 275,
+      "width": 190,
+      "height": 120,
+      "rotation": 0,
+      "fill": "rgba(245,158,11,0.22)",
+      "stroke": {
+        "color": "rgba(251,191,36,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Reintentar hasta\n3 veces",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      },
+      "containerId": "f59cff0d-1801-4a99-99f5-6f77142d12c1"
+    },
+    {
+      "id": "21517e4e-0187-4b15-957d-73fc6e45edcf",
+      "type": "hexagon",
+      "x": 1100,
+      "y": 80,
+      "width": 190,
+      "height": 90,
+      "rotation": 0,
+      "fill": "rgba(16,185,129,0.22)",
+      "stroke": {
+        "color": "rgba(52,211,153,1)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "text": {
+        "content": "Pedido enviado",
+        "fontFamily": "Inter",
+        "fontSize": 14,
+        "color": "rgba(255,255,255,0.92)",
+        "rotation": 0,
+        "align": "center",
+        "verticalAlign": "middle",
+        "bold": false,
+        "italic": false
+      }
+    }
+  ],
+  "connections": [
+    {
+      "id": "1addf590-1a9d-4672-8d92-6145eaf492c1",
+      "fromShapeId": "4e0f89d2-ef9c-44af-80d8-293aa9d9658e",
+      "toShapeId": "15a07865-309d-4a1d-83fe-7636473cf3fb",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow"
+    },
+    {
+      "id": "c1a6686a-963d-4d02-ad86-f5a6905393d0",
+      "fromShapeId": "15a07865-309d-4a1d-83fe-7636473cf3fb",
+      "toShapeId": "b28061e8-82a1-404b-b3a5-8ababf120fc4",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow"
+    },
+    {
+      "id": "9f7cabc3-b5fd-4610-a62e-c793a558107c",
+      "fromShapeId": "b28061e8-82a1-404b-b3a5-8ababf120fc4",
+      "toShapeId": "c13cb15c-91ee-4915-9ff3-7dbf9f7c77dd",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow",
+      "label": {
+        "content": "sí",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "bgFill": "rgba(30,32,58,1)",
+        "position": 0.5
+      }
+    },
+    {
+      "id": "b5c65234-af5d-490b-a0e9-533179e55682",
+      "fromShapeId": "b28061e8-82a1-404b-b3a5-8ababf120fc4",
+      "toShapeId": "f021dc9f-af66-4af7-b1b2-de559406c031",
+      "fromAnchor": {
+        "px": 0,
+        "py": 1
+      },
+      "toAnchor": {
+        "px": 0,
+        "py": -1
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow",
+      "label": {
+        "content": "no",
+        "fontFamily": "Inter",
+        "fontSize": 13,
+        "color": "rgba(255,255,255,0.92)",
+        "bgFill": "rgba(30,32,58,1)",
+        "position": 0.5
+      }
+    },
+    {
+      "id": "c28872da-463f-45bf-9b41-7e9b0eec6f67",
+      "fromShapeId": "f021dc9f-af66-4af7-b1b2-de559406c031",
+      "toShapeId": "9e80e5b8-a1f1-4610-af63-ae1d47d4dbad",
+      "fromAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow"
+    },
+    {
+      "id": "3e29d642-7556-4b74-802f-78cbc8acc70d",
+      "fromShapeId": "9e80e5b8-a1f1-4610-af63-ae1d47d4dbad",
+      "toShapeId": "15a07865-309d-4a1d-83fe-7636473cf3fb",
+      "fromAnchor": {
+        "px": 0,
+        "py": -1
+      },
+      "toAnchor": {
+        "px": 0,
+        "py": 1
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow"
+    },
+    {
+      "id": "f83c582d-a628-4e36-8537-0c3f430fcde1",
+      "fromShapeId": "c13cb15c-91ee-4915-9ff3-7dbf9f7c77dd",
+      "toShapeId": "21517e4e-0187-4b15-957d-73fc6e45edcf",
+      "fromAnchor": {
+        "px": 1,
+        "py": 0
+      },
+      "toAnchor": {
+        "px": -1,
+        "py": 0
+      },
+      "style": {
+        "color": "rgba(165,180,252,0.95)",
+        "width": 1.8,
+        "style": "solid"
+      },
+      "arrowHead": true,
+      "endMarker": "arrow"
+    }
+  ]
+}
