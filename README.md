@@ -4,6 +4,8 @@ Lienzo infinito y colaborativo para dibujar diagramas en el navegador: flujos, c
 
 *Infinite, collaborative diagramming canvas built with React, Konva and Supabase: flowcharts, UML classes and relational models, with autosave, real-time sync, AI generation and Miro import/export. UI and docs are in Spanish.*
 
+**[Probar la app](https://derivaapp.vercel.app)**: con "Probar sin registrarte" se abre un lienzo temporal, sin crear cuenta.
+
 ![Diagrama de flujo con contenedor, decisión y etiquetas](docs/capturas/flujo.png)
 
 ## Qué hace
